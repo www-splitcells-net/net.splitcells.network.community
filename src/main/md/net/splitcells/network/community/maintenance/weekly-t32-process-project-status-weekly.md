@@ -26,7 +26,6 @@ This does not apply for statuses, that show progress.
     * [ ] Execute the test with a reset script.
 * Check random source code file for problems with AI.
 # Tasks.
-* [ ] README links of hub to live.splitcells.net should be transformed to localhost in DevDistro.
 * [ ] `src/main/resources` should process any kind of file without the HTML prefix folder. The split into multiple folders has no advantage by default, but makes document organization a lot harder.
 * [ ] Move `gel.ext` and `gel.doc` into `gel.core`, in order to simplify the projects.
 * [ ] Test and thereby enforce validity of all links via SystemCellTest.

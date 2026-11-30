@@ -13,19 +13,6 @@ basic support for authentication and authorization is to be added to the server.
 For testing purposes the authentication and authorization system is used,
 to only provide server CPU and RAM usage in real time to the administrator of the server.
 # Tasks
-* [ ] Add new data field via the editor does not work anymore.
-    * [ ] Start making full stack tests for any action in the future. Start with this issue.
-        * [ ] Deploy UI test in daily CI, as otherwise these new tests will not be executed and checked regularly.
-        * [x] Test a case via EditorProcessorTest and `mvn clean install -Dtest.groups=testing_integration` where the solution is present when the first async check, because the input is so small.
-            * [x] Requesting `net/splitcells/gel/ui/editor/geal/form` does not work on local laptop, when the integration test is run.
-                * [x] Execute test in shell and check all JavaScript errors in browser, when the [editor](http://localhost:8443/net/splitcells/gel/ui/editor/geal/index.html) is loaded.
-                * [x] Optional JavaScript dependencies are treated like required dependencies. As these are not available in the gel.ui tests, the test fails.
-                * [x] Answer to `net/splitcells/gel/ui/editor/geal/form` is the empty string.
-        * [x] Test a case where the solution is so big, that multiple async checks are required, until the complete solution is present.
-        * [x] Standardize waiting time for GUI results.
-        * [x] Thereby check that async-user-session is empty at the end of the calculation.
-    * [x] This happens, when the problem is optimized first, a importCsvData argument is changed afterward and another solution is calculated.
-      -> Presence of async flag and its id was done incorrectly.
 * [ ] The new default editor optimization does not solve the Colloquium with default data anymore.
   Solve this first as otherwise solving the sport lesson assignment will be a lot harder.
     * [x] There seem to be too many tables with an identical discovery paths. See chapter `Duplicate Discovery Paths`
@@ -47,6 +34,8 @@ to only provide server CPU and RAM usage in real time to the administrator of th
     * [ ] Liquidate `net.splitcells.gel.test.functionality.ColloquiumPlanningTest` into `net.splitcells.gel.ui.editor.geal.example.ColloquiumPlanningTest`.
         * [ ] Liquidate `gel.ui` into `gel.editor`, in order to make the tests easier.
         * [ ] Liquidate `gel.ext` into `gel.core`, as it serves no propose.
+        * [ ] Mark one thing after another as deprecated, when it is migrated to `net.splitcells.gel.ui.editor.geal.example.ColloquiumPlanningTest`.
+        * [ ] When everything is deprecated, remove `net.splitcells.gel.test.functionality.ColloquiumPlanningTest`.
 * [ ] Solve sport lesson assignment.
     * [x] The editor has to store all intermediate optimization status, that were present during the for update/refresh requests.
       Otherwise, one does not see any optimization steps.
@@ -236,6 +225,19 @@ to only provide server CPU and RAM usage in real time to the administrator of th
 * [ ] When `Calculate solution` runs never completely remove the orange color.
 * [ ] When `Calculate solution` replace the text with `Calculating...` during the run and restore the original text afterward.
 # Done Tasks
+* [x] Add new data field via the editor does not work anymore.
+    * [x] Start making full stack tests for any action in the future. Start with this issue.
+        * [x] Deploy UI test in daily CI, as otherwise these new tests will not be executed and checked regularly.
+        * [x] Test a case via EditorProcessorTest and `mvn clean install -Dtest.groups=testing_integration` where the solution is present when the first async check, because the input is so small.
+            * [x] Requesting `net/splitcells/gel/ui/editor/geal/form` does not work on local laptop, when the integration test is run.
+                * [x] Execute test in shell and check all JavaScript errors in browser, when the [editor](http://localhost:8443/net/splitcells/gel/ui/editor/geal/index.html) is loaded.
+                * [x] Optional JavaScript dependencies are treated like required dependencies. As these are not available in the gel.ui tests, the test fails.
+                * [x] Answer to `net/splitcells/gel/ui/editor/geal/form` is the empty string.
+        * [x] Test a case where the solution is so big, that multiple async checks are required, until the complete solution is present.
+        * [x] Standardize waiting time for GUI results.
+        * [x] Thereby check that async-user-session is empty at the end of the calculation.
+    * [x] This happens, when the problem is optimized first, a importCsvData argument is changed afterward and another solution is calculated.
+      -> Presence of async flag and its id was done incorrectly.
 * [x] Solution calculation in editor got extremely slow. -> When there are not enough demands, in order to solve the problem an endless loop happens.
 * [x] Rename availableHalfYears to semester.
 * [x] Support complex problems with the default optimization.

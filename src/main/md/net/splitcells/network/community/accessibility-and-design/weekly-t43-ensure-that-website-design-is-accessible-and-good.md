@@ -20,6 +20,7 @@ Although, this law does not seem to apply to `splitcells.net`, this is an opport
     * [x] `window-menu.xsl` are not actually used. -> It is used. There was just some cache issue.
     * [ ] Deploy changes.
     * [ ] Adjust this on static website as well.
+* [ ] README links of hub to live.splitcells.net should be transformed to localhost in DevDistro.
 * [ ] Fix content of `https://splitcells.net/net/splitcells/network/legal/Developer_Certificate_of_Origin.v1.1.txt`.
 * [ ] Lists in texts does not look good compared to lists in the meta column.
 * [ ] Fix JavaScript error regarding Fancytree in website.

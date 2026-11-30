@@ -27,6 +27,7 @@ Data between tools, workflows an AI is shared via `net.splitcells.network.log` a
     * [ ] Ask if code has bugs.
     * [ ] Ask if code inspire new ideas.
     * [ ] Check if code is intuitive.
+    * [ ] Check if items of weekly tasks are located in the correct weekly task. 
     * [x] Wait between tasks, until there are no uncommited changes. 
     * [ ] Consider creating weekly CI workflows for that. Let these create pull requests.
         * [x] Set this up as a manual workflow, that is executed via a bash script on the local machine.
@@ -39,7 +40,11 @@ Data between tools, workflows an AI is shared via `net.splitcells.network.log` a
         * [ ] How to ensure, that Claude Code does not copy secrets?
         * [ ] How to best trigger/organize work? That's what agents are probably for. Are there any programs for this, that can be used for workflows?
           Consider integrating this into `ai.prompt.sh`.
+    * [ ] Create `ARCHITECTURE.md`.
+        * [ ] Link to project guidelines.
+    * [ ] Maintain `ARCHITECTURE.md`.
 * [ ] Create guidelines for all languages, data formats and project structure. Let them use these by skills.
+* [ ] Create a project skill, that requires the AI agent to do certain things to complete a project: define what and why something needs to be done. Create tests, that map to what part of the project. Cover all parts of the project's new code with tests. Define and limit start/scope/end of project.
 * [ ] Create prompt to this issue, that checks, whether the code guidelines fit to the source code and vice versa.
 * [ ] Create AI guidelines.
     * [ ] AI's primary goal for now, is to make things consistent.
@@ -54,6 +59,7 @@ Data between tools, workflows an AI is shared via `net.splitcells.network.log` a
 * [ ] Consider using local hardware.
     * [ ] Maybe wait for https://chatjimmy.ai/ hardware for consumers.
     * [ ] Check if local AMD card could be used.
+* [ ] Ask Claude Code to improve prompts.
 # Done Tasks
 * [x] Create an AI community where `net.splitcells.network.log` and `net.splitcells.network.community` is the main exchange between these. -> This is done for now, by requiring the AI to create issues for each task in that repo.
 * [x] Learn via complete material how to use Claude Code.
