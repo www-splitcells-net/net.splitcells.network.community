@@ -32,7 +32,7 @@ to only provide server CPU and RAM usage in real time to the administrator of th
     * [x] Create a test, that requires the solution to be complete, when the default is used in the editor.
     * [x] The rating report needs an explicit statement, if the solution is complete or not.
     * [ ] Liquidate `net.splitcells.gel.test.functionality.ColloquiumPlanningTest` into `net.splitcells.gel.ui.editor.geal.example.ColloquiumPlanningTest`.
-        * [ ] Liquidate `gel.ui` into `gel.editor`, in order to make the tests easier.
+        * [ ] Move `net.splitcells.gel.ui.editor.geal.example` into `gel.editor`, in order to make the tests easier.
         * [ ] Liquidate `gel.ext` into `gel.core`, as it serves no propose.
         * [ ] Mark one thing after another as deprecated, when it is migrated to `net.splitcells.gel.ui.editor.geal.example.ColloquiumPlanningTest`.
         * [ ] When everything is deprecated, remove `net.splitcells.gel.test.functionality.ColloquiumPlanningTest`.

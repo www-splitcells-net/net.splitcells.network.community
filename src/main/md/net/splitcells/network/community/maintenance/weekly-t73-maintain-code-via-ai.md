@@ -43,6 +43,7 @@ Data between tools, workflows an AI is shared via `net.splitcells.network.log` a
     * [ ] Create `ARCHITECTURE.md`.
         * [ ] Link to project guidelines.
     * [ ] Maintain `ARCHITECTURE.md`.
+    * [ ] Create a base skill, that requires the AI to consider, if there are any open questions, to check if the prompt was understood and to check if there is something incorrect with the prompt itself.
 * [ ] Create guidelines for all languages, data formats and project structure. Let them use these by skills.
 * [ ] Create a project skill, that requires the AI agent to do certain things to complete a project: define what and why something needs to be done. Create tests, that map to what part of the project. Cover all parts of the project's new code with tests. Define and limit start/scope/end of project.
 * [ ] Create prompt to this issue, that checks, whether the code guidelines fit to the source code and vice versa.
@@ -60,6 +61,7 @@ Data between tools, workflows an AI is shared via `net.splitcells.network.log` a
     * [ ] Maybe wait for https://chatjimmy.ai/ hardware for consumers.
     * [ ] Check if local AMD card could be used.
 * [ ] Ask Claude Code to improve prompts.
+* [ ] Add detailed code guidelines regarding things that deviate from public common defaults. 
 # Done Tasks
 * [x] Create an AI community where `net.splitcells.network.log` and `net.splitcells.network.community` is the main exchange between these. -> This is done for now, by requiring the AI to create issues for each task in that repo.
 * [x] Learn via complete material how to use Claude Code.
