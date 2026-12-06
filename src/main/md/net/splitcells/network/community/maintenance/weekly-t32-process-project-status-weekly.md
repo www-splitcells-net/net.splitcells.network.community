@@ -27,6 +27,8 @@ This does not apply for statuses, that show progress.
 * Check random source code file for problems with AI.
 # Tasks.
 * [ ] `src/main/resources` should process any kind of file without the HTML prefix folder. The split into multiple folders has no advantage by default, but makes document organization a lot harder.
+    * [x] Draft reading with html folder.
+    * [ ] Check if http://localhost:8443/net/splitcells/dem/resource/FileSystemViaClassResourcesTest/testWalkRecursively/1/2/3/test.txt works.
 * [ ] Move `gel.ext` and `gel.doc` into `gel.core`, in order to simplify the projects.
 * [ ] Test and thereby enforce validity of all links via SystemCellTest.
 * [ ] Use https://github.com/CodeIntelligenceTesting/jazzer to test website server.

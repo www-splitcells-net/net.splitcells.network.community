@@ -115,9 +115,16 @@ Projects that are being worked cyclically, and probably will never be finished:
   Furtheremore, the not supported rendering of check boxes still looks mostly ok.
   Using `[o]` has the benefit, that one does not need to note on all such tasks explicitly, that they were not done.
   -> Optional Reason for rejection.
+## [Name of Sub Task]
+[...]
+## [Name of Sub Task]
+[...]
 # Done Tasks
 [Tasks that are done and stored for documentation purposes.
-This is optional, so that one can easily see only the open tasks.]
+This is optional, so that one can easily see only the open tasks.
+If this gets too big, consider creating a file named like the issue, but where `.md` is replaced with `.log.md`.
+There one chapter for each sub task is created. The title is `\[ \] [DD-MM-YYYY] Title` should be place in chronological order.
+This is primarily for big sub tasks or done tasks.]
 # Future Ideas
 [List followup tasks to this ticket here.
  Mark these tasks as done, when tasks are made based on these ideas.

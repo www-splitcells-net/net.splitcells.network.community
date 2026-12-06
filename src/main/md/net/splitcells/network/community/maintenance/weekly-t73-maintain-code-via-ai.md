@@ -21,14 +21,14 @@ Data between tools, workflows an AI is shared via `net.splitcells.network.log` a
     * [x] Check if changelogs are complete according to git commits.
     * [x] Improve texts like the ones in the Symbiosis Project. -> Use this only for the `net.splitcells.network` repo for now.
     * [o] Log real live server error logs in private network log repo and let it analyze by Claude Code. -> There are not enough use cases for that, right now.
-    * [ ] Check a random source code file for inconsistency and other problems.
+    * [x] Review a random source code file for inconsistency and other problems.
     * [x] Create a single command for all tasks. -> maintain.via.claude.code.sh
-    * [ ] Ask if source code corresponds to the projects guidelines or public guidelines.
-    * [ ] Ask if code has bugs.
-    * [ ] Ask if code inspire new ideas.
-    * [ ] Check if code is intuitive.
-    * [ ] Check if items of weekly tasks are located in the correct weekly task. 
-    * [x] Wait between tasks, until there are no uncommited changes. 
+    * [x] Ask if source code corresponds to the projects guidelines or public guidelines.
+    * [x] Ask if code has bugs.
+    * [x] Ask if code inspire new ideas.
+    * [x] Check if code is intuitive.
+    * [o] Check if items of weekly tasks are located in the correct weekly task. 
+    * [x] Wait between tasks, until there are no uncommited changes.
     * [ ] Consider creating weekly CI workflows for that. Let these create pull requests.
         * [x] Set this up as a manual workflow, that is executed via a bash script on the local machine.
         * [o] Create PR requests in Codeberg for each task, if anything was done. -> Pull request management would not save time for now.
@@ -40,10 +40,14 @@ Data between tools, workflows an AI is shared via `net.splitcells.network.log` a
         * [ ] How to ensure, that Claude Code does not copy secrets?
         * [ ] How to best trigger/organize work? That's what agents are probably for. Are there any programs for this, that can be used for workflows?
           Consider integrating this into `ai.prompt.sh`.
+        * [ ] Consider create single prompt for daily CI with a dedicated skill, to execute all defined AI prompts.
+          Create a big report and dedicated branch out of it and at the beginning state, what things is required to be done.
+          Also order all things, that could be done, according to their priority.
     * [ ] Create `ARCHITECTURE.md`.
         * [ ] Link to project guidelines.
     * [ ] Maintain `ARCHITECTURE.md`.
-    * [ ] Create a base skill, that requires the AI to consider, if there are any open questions, to check if the prompt was understood and to check if there is something incorrect with the prompt itself.
+    * [x] Create a base skill, that requires the AI to consider, if there are any open questions, to check if the prompt was understood and to check if there is something incorrect with the prompt itself.
+    * [ ] Create a prompt to review the commits of the last 7 days.
 * [ ] Create guidelines for all languages, data formats and project structure. Let them use these by skills.
 * [ ] Create a project skill, that requires the AI agent to do certain things to complete a project: define what and why something needs to be done. Create tests, that map to what part of the project. Cover all parts of the project's new code with tests. Define and limit start/scope/end of project.
 * [ ] Create prompt to this issue, that checks, whether the code guidelines fit to the source code and vice versa.
@@ -61,7 +65,13 @@ Data between tools, workflows an AI is shared via `net.splitcells.network.log` a
     * [ ] Maybe wait for https://chatjimmy.ai/ hardware for consumers.
     * [ ] Check if local AMD card could be used.
 * [ ] Ask Claude Code to improve prompts.
-* [ ] Add detailed code guidelines regarding things that deviate from public common defaults. 
+* [ ] Add detailed code guidelines regarding things that deviate from public common defaults.
+* [ ] Should every issue here be a persistent agent?
+* [ ] State how much effort should be put in a task and for which parts of it.
+* [ ] Extend task format, so that sub-tasks can get their own chapter each. This would be helpful for long-running issues.
+  Especially, where AI creates a lot of relevant context text.
+* [ ] Try letting Claude Code doing the next task in an issue of this community repo, in order to get a feeling for Claude Code's performance.
+* [ ] Use roles, so that AI agent knows to look for things, that the prompter did not know and also are not noted in the skill files.
 # Done Tasks
 * [x] Create an AI community where `net.splitcells.network.log` and `net.splitcells.network.community` is the main exchange between these. -> This is done for now, by requiring the AI to create issues for each task in that repo.
 * [x] Learn via complete material how to use Claude Code.
