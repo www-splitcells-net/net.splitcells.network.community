@@ -31,11 +31,11 @@ to only provide server CPU and RAM usage in real time to the administrator of th
     * [x] It is a good idea in general to select all free demands in the demand selector. This avoids requiring initially complete solutions as well. -> This only done in the RepairOptimizationStep, in order to keep the constraint based repair simple.
     * [x] Create a test, that requires the solution to be complete, when the default is used in the editor.
     * [x] The rating report needs an explicit statement, if the solution is complete or not.
-    * [ ] Liquidate `net.splitcells.gel.test.functionality.ColloquiumPlanningTest` into `net.splitcells.gel.ui.editor.geal.example.ColloquiumPlanningTest`.
-        * [ ] Move `net.splitcells.gel.ui.editor.geal.example` into `gel.editor`, in order to make the tests easier.
-        * [ ] Liquidate `gel.ext` into `gel.core`, as it serves no propose.
-        * [ ] Mark one thing after another as deprecated, when it is migrated to `net.splitcells.gel.ui.editor.geal.example.ColloquiumPlanningTest`.
+    * [ ] Liquidate `net.splitcells.gel.test.functionality.ColloquiumPlanningTest` into `net.splitcells.gel.editor.geal.examples.ColloquiumPlanningTest`.
+        * [ ] Mark one thing after another as deprecated, when it is migrated to `net.splitcells.gel.editor.geal.examples.ColloquiumPlanningTest`.
         * [ ] When everything is deprecated, remove `net.splitcells.gel.test.functionality.ColloquiumPlanningTest`.
+    * [ ] Liquidate `gel.ext` into `gel.core`, as it serves no propose.
+    * [ ] Move `net.splitcells.gel.ui.editor.geal.example` into `gel.editor`, in order to make the tests easier.
 * [ ] Solve sport lesson assignment.
     * [x] The editor has to store all intermediate optimization status, that were present during the for update/refresh requests.
       Otherwise, one does not see any optimization steps.
