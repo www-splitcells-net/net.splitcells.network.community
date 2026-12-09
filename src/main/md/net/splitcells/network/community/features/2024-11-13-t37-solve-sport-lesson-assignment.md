@@ -33,6 +33,8 @@ to only provide server CPU and RAM usage in real time to the administrator of th
     * [x] The rating report needs an explicit statement, if the solution is complete or not.
     * [ ] Liquidate `net.splitcells.gel.test.functionality.ColloquiumPlanningTest` into `net.splitcells.gel.editor.geal.examples.ColloquiumPlanningTest`.
         * [ ] Mark one thing after another as deprecated, when it is migrated to `net.splitcells.gel.editor.geal.examples.ColloquiumPlanningTest`.
+        * [ ] Fix `net.splitcells.gel.editor.geal.examples.ColloquiumPlanningTest#testComplexity` by reimplementing the hill climber as an OnlineOptimization,
+          which is simpler.
         * [ ] When everything is deprecated, remove `net.splitcells.gel.test.functionality.ColloquiumPlanningTest`.
     * [ ] Liquidate `gel.ext` into `gel.core`, as it serves no propose.
     * [ ] Move `net.splitcells.gel.ui.editor.geal.example` into `gel.editor`, in order to make the tests easier.
