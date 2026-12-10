@@ -72,6 +72,7 @@ Data between tools, workflows an AI is shared via `net.splitcells.network.log` a
   Especially, where AI creates a lot of relevant context text.
 * [ ] Try letting Claude Code doing the next task in an issue of this community repo, in order to get a feeling for Claude Code's performance.
 * [ ] Use roles, so that AI agent knows to look for things, that the prompter did not know and also are not noted in the skill files.
+* [ ] Consider speech to text for the shell project via Claude Code or Whisper. 
 # Done Tasks
 * [x] Create an AI community where `net.splitcells.network.log` and `net.splitcells.network.community` is the main exchange between these. -> This is done for now, by requiring the AI to create issues for each task in that repo.
 * [x] Learn via complete material how to use Claude Code.

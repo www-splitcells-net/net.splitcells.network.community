@@ -24,7 +24,7 @@ as long as no additional network expansions are bought for the package.
 * Check htop.
 * Update Prometheus based Podman deployment.
 ## Open Tasks
-* [ ] Full stack integration tests are not working anymore.
+* [ ] Full stack integration tests are not running anymore.
 * [ ] Regularly update deployed JVM version in build image on live server.
 * [ ] Make local distro app download work again.
     * [x] Make the run runnable again. 
