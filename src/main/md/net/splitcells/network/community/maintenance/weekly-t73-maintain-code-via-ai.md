@@ -46,7 +46,7 @@ Data between tools, workflows an AI is shared via `net.splitcells.network.log` a
         * [ ] Link to project guidelines.
         * [ ] Maintain project guideline links with weekly prompt.
         * [ ] List file/project structure overview, where each project gets a very short one line description. See https://architecture.md/
-        * [ ] Maintain `ARCHITECTURE.md`.
+        * [ ] Note that `ARCHITECTURE.md` should be usable for humans and AI. Make this file a short as possible and consider it more of a starting point and not a complete architecture description.
     * [x] Create a base skill, that requires the AI to consider, if there are any open questions, to check if the prompt was understood and to check if there is something incorrect with the prompt itself.
     * [x] Create a weekly prompt to review the commits of the last 7 days.
     * [ ] Check news regarding security vulnerabilities and check if these are relevant to the project.
