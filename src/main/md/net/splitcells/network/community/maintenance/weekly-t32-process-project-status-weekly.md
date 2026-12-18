@@ -20,15 +20,11 @@ This does not apply for statuses, that show progress.
     * TODO When full coverage: do full UnitTest only test coverage as well.
 * Static server status: http://localhost:8443/net/splitcells/network/status.html
 * Check warnings like Maven warnings during `Build Reports` in Daily CI: https://codeberg.org/splitcells-net/net.splitcells.network.hub/actions
-* Update Java knowledge: https://javaevolved.github.io/de/
 * Set up project on fresh computer or at least user, to find bootstrapping issues, that cannot be found via CI.
     * [ ] Correct project registration for net.splitcells.network.hub and net.splitcells.network.
     * [ ] Execute the test with a reset script.
 * Check random source code file for problems with AI.
 # Tasks.
-* [ ] `src/main/resources` should process any kind of file without the HTML prefix folder. The split into multiple folders has no advantage by default, but makes document organization a lot harder.
-    * [x] Draft reading with html folder.
-    * [ ] Check if http://localhost:8443/net/splitcells/dem/resource/FileSystemViaClassResourcesTest/testWalkRecursively/1/2/3/test.txt works.
 * [ ] Move `gel.ext` and `gel.doc` into `gel.core`, in order to simplify the projects.
 * [ ] Test and thereby enforce validity of all links via SystemCellTest.
 * [ ] Use https://github.com/CodeIntelligenceTesting/jazzer to test website server.
@@ -58,6 +54,9 @@ This does not apply for statuses, that show progress.
     * [ ] Test generated artifacts.
     * [ ] Note, that this ensures, that artifacts are usable as well and thereby indirectly improves overhaul software quality.
 # Done Tasks
+* [x] `src/main/resources` should process any kind of file without the HTML prefix folder. The split into multiple folders has no advantage by default, but makes document organization a lot harder.
+    * [x] Draft reading with HTML folder.
+    * [x] Check if http://localhost:8443/test.txt works.
 * [x] Synchronize repos with Codeberg via one command. `repos.synchronize` should be the best, but a project command would be enough.
   Currently, `repos.pull.from.codeberg.sh && repos.push.at.all` is used.
     * [x] Which remotes does `repos.synchronize` act upon? -> The origin is synchonrized.

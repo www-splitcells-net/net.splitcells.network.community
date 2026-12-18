@@ -2,7 +2,7 @@
 # Service Tasks
 * [ ] Ask Claude code or ChatGPT (that has access to the public source code),
   if something is done an old way or if something could be done better.
-* [ ] Follow Java blogs and communities.
+* [ ] Follow Java blogs, news and communities.
 * [ ] Look up news of dependencies.
 # Tasks
 * [ ] https://foojay.io/today/beyond-mvn-install-maven-practices/

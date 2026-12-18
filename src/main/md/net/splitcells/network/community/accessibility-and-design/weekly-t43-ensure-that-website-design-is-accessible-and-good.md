@@ -22,6 +22,9 @@ Although, this law does not seem to apply to `splitcells.net`, this is an opport
     * [ ] Adjust this on static website as well.
 * [ ] README links of hub to live.splitcells.net should be transformed to localhost in DevDistro.
 * [ ] Fix content of `https://splitcells.net/net/splitcells/network/legal/Developer_Certificate_of_Origin.v1.1.txt`.
+* [ ] Merge `net.splitcells.network.hub` README into `net.splitcells.network`, as otherwise the core repo's README is quite empty.
+  -> Do not do this, because hub is an inventory for all repo and the README links to not core stuff like `net.splitcells.network.comunity`.
+  Document this reasoning.
 * [ ] Lists in texts does not look good compared to lists in the meta column.
 * [ ] Fix JavaScript error regarding Fancytree in website.
 * [ ] Privacy pop up does not work nicely with multiple lines of text and small display.

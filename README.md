@@ -3,7 +3,7 @@
 > This project stores, organizes and develops tasks and ideas for the Splitcells Network.
 
 * [splitcells.net Status](https://splitcells.net/net/splitcells/network/status.html)
-* Current last ticket ID: 75
+* Current last ticket ID: 76
 ## Standard Projects
 Projects that are being worked cyclically, and probably will never be finished:
 * Accessibility and Design: Improve accessibility:
