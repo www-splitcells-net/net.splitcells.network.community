@@ -25,6 +25,7 @@ as long as no additional network expansions are bought for the package.
 * Update Prometheus based Podman deployment.
 ## Open Tasks
 * [ ] Full stack integration tests are not running anymore.
+* [ ] Detect diverging histories, which make the git pulls fail.
 * [ ] Regularly update deployed JVM version in build image on live server.
     * [ ] Is redeploying enough for that?
 * [ ] Make local distro app download work again.
