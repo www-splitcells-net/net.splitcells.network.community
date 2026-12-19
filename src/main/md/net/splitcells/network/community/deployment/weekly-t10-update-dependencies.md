@@ -8,23 +8,25 @@ Ensure, that the dependencies of all program code (i.e. Java) is up to date.
 * Check for new Maven versions: https://maven.apache.org/docs/history.html
 * Test desktop application.
 # Tasks
-* [ ] Analyze image with AI for security vulnerability.
+* [ ] Add automatic dependency updates for distro repo as well.
+    * [ ] See if toolbox does this for all plugins already.
+    * [ ] What about plugins, that are implicitly used as these are used by Maven by default (i.e. the plugin cleaning the workspace)?
 * [ ] [Migrate to Maven 4](./2025-09-03-t65-migrate-to-maven-4.md)
-* [ ] Make incremental updates work: https://github.com/maveniverse/toolbox/issues/442
 * [ ] Add automatic updates for all Maven plugins by adding the plugins to the bom.
     * [ ] `net.splitcells.pom.java.defaults`
     * [ ] `net.splitcells.pom.java.minimal`
     * [ ] `net.splitcells.network.distro`
     * [ ] `net.splitcells.network.distro.java`
     * [ ] `net.splitcells.network.distro.swt`
-* [ ] Add automatic dependency updates for distro repo as well.
 * [ ] Check if no versions are present in POM-XMLs.
 * [ ] Check in program if Java version is new enough. This is relevant, in order to detect vulnerable JVM version.
     * [ ] Establish single source of minimal required JVM version. Provide this version in to Java program.
     * [ ] Check currently used JVM version to the required one.
 * [ ] Backup binaries of dependencies, in order to have fall backs in case of
   internet or security problems. For instance, check if version is affected by Java4shell. 
+* [ ] Analyze image with AI for security vulnerability.
 # Done Tasks
+* [x] Make incremental updates work: https://github.com/maveniverse/toolbox/issues/442
 * [x] Update JVM version on live server, because of Java4shell.
 * [x] Try out toolbox to update all dependencies and plugins: https://maveniverse.eu/docs/toolbox/plugin-documentation/versions-mojo.html
   -> Toolbox is adapted.

@@ -7,7 +7,6 @@
     * Check via browser, if there are client side errors.
     * Check via browser, if really no cookies are set.
 # Tasks
-* [ ] Detect error when website is rendered to file system for SFTP deployment.
 * [ ] First [Publish public website source code](../compatibility-portability-and-adaptability/2021-03-21-t70-publish-public-website-source-code.md) has to be done.
     * [ ] [Deploy static website via daily Codeberg CI](../maintenance/weekly-t32-process-project-status-weekly.md).
     * [ ] Enable Javadoc rendering in workflow. It was disabled, as it takes a lot of time on the local computer.
@@ -20,6 +19,7 @@
 * [ ] Disallow any XSL warnings and errors by default.
     * [ ] Remove all XSL warnings and errors.
 # Done Tasks
+* [x] Detect error when website is rendered to file system for SFTP deployment.
 * [o] Remove symbiosis project from website, as it is of too low quality and incomplete. -> It is ok for now.
 * [x] Let all interactive pages be a redirect to the live server instead.
   Use a special domain for that, that is a placeholder and is used for nothing else.

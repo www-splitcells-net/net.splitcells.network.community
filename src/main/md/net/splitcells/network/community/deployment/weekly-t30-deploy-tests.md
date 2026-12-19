@@ -76,6 +76,7 @@ Some tests are executed on servers in order to ensure, that the software works o
     * [x] Create log of skipped execution in local network log, caused by not reachable servers. -> This not needed/useful for now.
     * [x] Create and commit runtime results to network log.
     * [ ] Execute `bin/worker.test.at` in daily CI, in order to log is results in the network log repo.
+      -> Do this via `bin/cluster.deploy.test.sh` and add this t the weekly task.
 * [ ] On live server create a status report for UI tests. Create a warning a UI test failed and create a histogram of failed tests.
 * [ ] Migrate Codeberg workflow to `repos.test`.
 * [ ] Migrate GitHub workflow to `repos.test`.

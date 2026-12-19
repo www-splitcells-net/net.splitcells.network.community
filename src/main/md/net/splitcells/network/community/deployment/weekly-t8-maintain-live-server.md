@@ -26,6 +26,7 @@ as long as no additional network expansions are bought for the package.
 ## Open Tasks
 * [ ] Full stack integration tests are not running anymore.
 * [ ] Regularly update deployed JVM version in build image on live server.
+    * [ ] Is redeploying enough for that?
 * [ ] Make local distro app download work again.
     * [x] Make the run runnable again. 
     * [ ] Stop app if local port is not available to start the HTTP server.
